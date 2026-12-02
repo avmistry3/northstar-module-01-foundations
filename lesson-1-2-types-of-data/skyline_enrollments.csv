@@ -1,0 +1,101 @@
+enrollment_id,course_name,enrollment_year,final_grade,hours_studied,completion_status
+ENR-64907,Tableau Fundamentals,2023,B,25,In Progress
+ENR-290679,Python for Beginners,2023,B,34,In Progress
+ENR-101421,Python for Beginners,2024,D,32,In Progress
+ENR-816309,SQL Bascis,2025,D,30,Completed
+ENR-437023,Tableau Fundamentals,2022,C,28,Completed
+ENR-289501,SQL Bascis,2025,B,22,Dropped
+ENR-122931,Statistics 101,2023,A,27,Dropped
+ENR-889234,Tableau Fundamentals,2025,B,26,In Progress
+ENR-954975,SQL Bascis,2024,A,30,Completed
+ENR-927321,Python for Beginners,2025,B,32,Dropped
+ENR-50007,Python for Beginners,2025,C,32,Dropped
+ENR-407540,Tableau Fundamentals,2025,B,38,Dropped
+ENR-572248,SQL Bascis,2023,C,23,In Progress
+ENR-599633,Python for Beginners,2025,A,29,Completed
+ENR-358334,Python for Beginners,2024,C,28,Completed
+ENR-367352,Tableau Fundamentals,2024,B,22,Completed
+ENR-903477,Python for Beginners,2023,B,28,Completed
+ENR-64422,Python for Beginners,2025,B,31,Completed
+ENR-177418,SQL Bascis,2023,F,31,In Progress
+ENR-151618,SQL Bascis,2023,A,27,Dropped
+ENR-363597,SQL Bascis,2023,A,29,Completed
+ENR-598211,Tableau Fundamentals,2023,C,31,In Progress
+ENR-360010,Tableau Fundamentals,2023,C,31,Dropped
+ENR-745775,SQL Bascis,2025,B,40,Completed
+ENR-267072,Tableau Fundamentals,2023,A,18,In Progress
+ENR-181732,Python for Beginners,2023,A,28,Completed
+ENR-11751,Python for Beginners,2023,C,32,Completed
+ENR-959910,Python for Beginners,2023,B,27,Dropped
+ENR-467468,Python for Beginners,2023,A,28,In Progress
+ENR-821165,SQL Bascis,2024,B,28,In Progress
+ENR-101869,Python for Beginners,2024,A,27,Completed
+ENR-931310,SQL Bascis,2023,C,26,Dropped
+ENR-636628,SQL Bascis,2023,B,27,Dropped
+ENR-405936,SQL Bascis,2023,A,29,In Progress
+ENR-83271,SQL Bascis,2022,A,22,Completed
+ENR-16915,Python for Beginners,2024,D,23,In Progress
+ENR-340782,SQL Bascis,2025,B,32,Dropped
+ENR-777598,Statistics 101,2022,C,31,Completed
+ENR-480099,Statistics 101,2024,B,33,Dropped
+ENR-116993,SQL Bascis,2022,B,26,In Progress
+ENR-959379,SQL Bascis,2024,D,31,Dropped
+ENR-56019,Python for Beginners,2025,C,31,Completed
+ENR-107270,Python for Beginners,2022,A,39,Dropped
+ENR-709545,SQL Bascis,2022,B,25,In Progress
+ENR-159081,Statistics 101,2024,B,35,Completed
+ENR-142382,Python for Beginners,2024,A,36,In Progress
+ENR-838450,SQL Bascis,2025,A,35,Completed
+ENR-960647,Statistics 101,2024,F,33,Dropped
+ENR-32267,SQL Bascis,2023,A,33,Completed
+ENR-315976,SQL Bascis,2024,A,29,Completed
+ENR-965410,Python for Beginners,2023,C,33,Dropped
+ENR-461556,Tableau Fundamentals,2022,A,21,Completed
+ENR-611261,SQL Bascis,2022,C,41,In Progress
+ENR-510090,SQL Bascis,2024,C,26,Dropped
+ENR-288209,Python for Beginners,2024,B,25,In Progress
+ENR-502089,Python for Beginners,2023,D,25,Dropped
+ENR-888536,SQL Bascis,2025,B,29,Completed
+ENR-48528,Tableau Fundamentals,2024,A,40,Completed
+ENR-816139,Statistics 101,2023,B,39,In Progress
+ENR-329917,SQL Bascis,2024,B,33,Dropped
+ENR-370146,Tableau Fundamentals,2023,B,29,Dropped
+ENR-557010,SQL Bascis,2022,A,42,Completed
+ENR-850430,SQL Bascis,2023,B,28,Completed
+ENR-516421,Tableau Fundamentals,2023,D,25,In Progress
+ENR-226911,Tableau Fundamentals,2023,B,28,Dropped
+ENR-871166,Python for Beginners,2024,A,30,In Progress
+ENR-648480,Tableau Fundamentals,2025,C,42,Dropped
+ENR-679784,Python for Beginners,2024,A,33,In Progress
+ENR-562678,Python for Beginners,2024,A,26,In Progress
+ENR-602250,SQL Bascis,2022,B,26,In Progress
+ENR-858652,Python for Beginners,2024,A,28,In Progress
+ENR-340577,Statistics 101,2025,D,43,In Progress
+ENR-23157,SQL Bascis,2023,A,32,In Progress
+ENR-427582,Tableau Fundamentals,2023,A,29,Dropped
+ENR-946316,Python for Beginners,2024,A,37,In Progress
+ENR-816647,SQL Bascis,2024,D,37,In Progress
+ENR-687542,SQL Bascis,2022,D,30,Completed
+ENR-547659,Python for Beginners,2025,D,28,Dropped
+ENR-465487,Python for Beginners,2023,B,41,In Progress
+ENR-728103,Tableau Fundamentals,2025,B,29,Completed
+ENR-574678,Python for Beginners,2022,B,31,Dropped
+ENR-679361,Tableau Fundamentals,2022,D,32,Dropped
+ENR-845156,SQL Bascis,2024,C,35,Dropped
+ENR-709041,Python for Beginners,2024,A,24,Completed
+ENR-635480,Statistics 101,2023,B,25,Dropped
+ENR-943335,Tableau Fundamentals,2024,A,27,Dropped
+ENR-883999,Python for Beginners,2023,F,32,In Progress
+ENR-519751,Python for Beginners,2023,B,34,Dropped
+ENR-555898,Python for Beginners,2022,A,21,Completed
+ENR-710941,Python for Beginners,2025,B,34,Completed
+ENR-449873,Tableau Fundamentals,2024,C,18,In Progress
+ENR-402714,Statistics 101,2024,A,29,In Progress
+ENR-544843,Python for Beginners,2023,B,36,In Progress
+ENR-43388,Tableau Fundamentals,2022,B,38,In Progress
+ENR-898502,SQL Bascis,2024,F,29,Dropped
+ENR-800807,Tableau Fundamentals,2024,B,25,Dropped
+ENR-686804,Python for Beginners,2025,F,37,Dropped
+ENR-200279,Python for Beginners,2024,A,38,Completed
+ENR-771085,Python for Beginners,2024,B,29,Completed
+ENR-870031,Python for Beginners,2024,D,39,Completed
